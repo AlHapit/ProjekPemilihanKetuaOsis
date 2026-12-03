@@ -1,0 +1,247 @@
+/* ==================================
+   HASIL MOBILE ADMIN
+================================== */
+
+.mobile-summary,
+.mobile-info {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* =========================
+     HEADER
+  ========================= */
+
+  .hasil-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .hasil-header h2 {
+    font-size: 26px;
+  }
+
+  .hasil-header p {
+    font-size: 13px;
+  }
+
+  .export-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px;
+  }
+
+  /* =========================
+     STATISTIK
+  ========================= */
+
+  .hasil-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .hasil-stat-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .hasil-stat-card i {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+
+  .hasil-stat-card h4 {
+    font-size: 11px;
+    margin-bottom: 2px;
+  }
+
+  .hasil-stat-card span {
+    font-size: 20px;
+  }
+
+  /* =========================
+     GRID
+  ========================= */
+
+  .hasil-grid {
+    display: block;
+  }
+
+  .right-column {
+    margin-top: 20px;
+  }
+
+  /* =========================
+     CARD
+  ========================= */
+
+  .hasil-card,
+  .chart-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .card-title h3 {
+    font-size: 18px;
+  }
+
+  /* =========================
+     KANDIDAT
+  ========================= */
+
+  .candidate-item {
+    display: flex;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .candidate-rank {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  .candidate-photo {
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    flex-shrink: 0;
+  }
+
+  .candidate-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .candidate-info h4 {
+    font-size: 14px;
+    margin-bottom: 2px;
+  }
+
+  .candidate-info p {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .progress-bar {
+    height: 7px;
+  }
+
+  .candidate-vote {
+    min-width: 60px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .candidate-vote strong {
+    font-size: 18px;
+  }
+
+  .candidate-vote span {
+    font-size: 11px;
+  }
+
+  .candidate-vote small {
+    font-size: 11px;
+  }
+
+  /* =========================
+     SUMMARY
+  ========================= */
+
+  .summary-item {
+    padding: 10px 0;
+    gap: 10px;
+  }
+
+  .summary-item span {
+    font-size: 12px;
+  }
+
+  .summary-item strong {
+    font-size: 13px;
+  }
+
+  /* =========================
+     CHART
+  ========================= */
+
+  .chart-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .chart-wrapper {
+    max-width: 220px;
+  }
+
+  .detail-item {
+    padding: 12px;
+  }
+
+  .detail-item strong {
+    font-size: 14px;
+  }
+
+  .detail-item span {
+    font-size: 12px;
+  }
+
+  .detail-item b {
+    font-size: 16px;
+  }
+
+  /* =========================
+     OVERFLOW FIX
+  ========================= */
+
+  .candidate-info,
+  .summary-item,
+  .detail-item {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+}
+
+/* ==================================
+   EXTRA SMALL DEVICE
+================================== */
+
+@media (max-width: 480px) {
+  .hasil-header h2 {
+    font-size: 22px;
+  }
+
+  .hasil-stats {
+    gap: 10px;
+  }
+
+  .hasil-stat-card {
+    padding: 12px;
+  }
+
+  .hasil-stat-card span {
+    font-size: 18px;
+  }
+
+  .candidate-photo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .candidate-vote strong {
+    font-size: 16px;
+  }
+
+  .chart-wrapper {
+    max-width: 180px;
+  }
+}

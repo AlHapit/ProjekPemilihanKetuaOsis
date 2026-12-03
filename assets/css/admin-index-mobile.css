@@ -1,0 +1,227 @@
+/* ===================================
+   ADMIN DASHBOARD MOBILE
+=================================== */
+
+@media (max-width: 768px) {
+  .content {
+    padding-bottom: 90px;
+  }
+
+  /* ===================
+     STATISTIK
+  =================== */
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+
+    margin-bottom: 18px;
+  }
+
+  .stat-card {
+    padding: 16px;
+
+    flex-direction: column;
+    text-align: center;
+
+    gap: 10px;
+
+    border-radius: 18px;
+  }
+
+  .stat-card i {
+    width: 44px;
+    height: 44px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+  }
+
+  .stat-card h3 {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .stat-card span {
+    font-size: 24px;
+  }
+
+  /* ===================
+     PROGRESS CARD
+  =================== */
+
+  .progress-card {
+    padding: 20px;
+    min-height: 420px;
+  }
+
+  .progress-card h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .chart-container {
+    width: 220px;
+    height: 220px;
+
+    margin: 0 auto 10px;
+  }
+
+  .vote-stats {
+    gap: 30px;
+    margin: 18px 0;
+  }
+
+  .vote-item:first-child {
+    padding-right: 30px;
+  }
+
+  .vote-item h3 {
+    font-size: 24px;
+  }
+
+  .vote-item span {
+    font-size: 12px;
+  }
+
+  .progress-card p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  /* ===================
+     BOTTOM GRID
+  =================== */
+
+  .bottom-grid {
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+  }
+
+  /* ===================
+     RANKING
+  =================== */
+
+  .ranking-card {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .ranking-card h2 {
+    font-size: 20px;
+  }
+
+  .ranking-item {
+    padding: 14px 0;
+  }
+
+  .ranking-item strong {
+    font-size: 14px;
+  }
+
+  .ranking-item p {
+    font-size: 12px;
+  }
+
+  .ranking-item span {
+    font-size: 14px;
+  }
+
+  /* ===================
+     QUICK ACTION
+  =================== */
+
+  .quick-actions {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .quick-actions h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .quick-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .quick-actions h2 {
+    grid-column: 1/-1;
+  }
+
+  .quick-actions a {
+    margin: 0;
+
+    padding: 14px;
+
+    flex-direction: column;
+    text-align: center;
+
+    gap: 10px;
+
+    border-radius: 16px;
+  }
+
+  .quick-actions i {
+    width: 46px;
+    height: 46px;
+
+    font-size: 16px;
+  }
+
+  .quick-actions span {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+}
+
+/* ===================
+   SMALL PHONE
+=================== */
+
+@media (max-width: 480px) {
+  .dashboard-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .stat-card span {
+    font-size: 22px;
+  }
+
+  .chart-container {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .chart-container {
+    position: relative !important;
+    width: 180px !important;
+    height: 180px !important;
+    margin: 20px auto !important;
+  }
+
+  .chart-center {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+
+    transform: translate(-50%, -50%) !important;
+
+    font-size: 24px !important;
+    font-weight: 700 !important;
+
+    color: var(--primary);
+    z-index: 10;
+  }
+}

@@ -1,0 +1,322 @@
+/* ====================================
+   GLOBAL MOBILE RESPONSIVE
+==================================== */
+
+.mobile-nav {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .container {
+    display: block;
+  }
+
+  /* ====================
+     SIDEBAR
+  ==================== */
+
+  .sidebar {
+    display: none !important;
+  }
+
+  /* ====================
+     CONTENT
+  ==================== */
+
+  .content {
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+    padding-bottom: 85px;
+  }
+
+  /* ====================
+     HEADER
+  ==================== */
+
+  .header {
+    padding: 14px 16px;
+    border-radius: 16px;
+    margin-bottom: 16px;
+  }
+
+  .header h1 {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .header p {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .user {
+    gap: 8px;
+  }
+
+  .user img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .user-info h4 {
+    font-size: 13px;
+  }
+
+  .user-info span {
+    font-size: 11px;
+  }
+
+  /* ====================
+     HERO DASHBOARD
+  ==================== */
+
+  .hero {
+    min-height: 210px;
+
+    padding: 22px 18px;
+
+    border-radius: 20px;
+
+    margin-bottom: 18px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+
+    padding-top: 8px;
+  }
+
+  .badge {
+    font-size: 11px;
+    padding: 7px 12px;
+    margin-bottom: 12px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+    line-height: 1.25;
+  }
+
+  .hero p {
+    font-size: 12px;
+    margin-bottom: 14px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-buttons a {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  /* ====================
+     PROGRESS DASHBOARD
+  ==================== */
+
+  .progress {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .progress .card {
+    min-width: auto !important;
+
+    width: 100%;
+
+    padding: 12px 8px;
+
+    border-radius: 14px;
+
+    text-align: center;
+  }
+
+  .progress .number {
+    width: 34px;
+    height: 34px;
+
+    margin: 0 auto 8px;
+
+    border-radius: 10px;
+  }
+
+  .progress .number i {
+    font-size: 12px;
+  }
+
+  .progress .card h3 {
+    font-size: 11px;
+
+    line-height: 1.3;
+
+    margin-bottom: 0;
+  }
+
+  .progress .card p {
+    display: none;
+  }
+
+  /* ====================
+     SECTION TITLE
+  ==================== */
+
+  .section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 14px;
+  }
+
+  .section-title h2 {
+    font-size: 22px;
+  }
+
+  .section-title a {
+    font-size: 13px;
+  }
+
+  /* ====================
+     MOBILE NAVIGATION
+  ==================== */
+
+  .mobile-nav {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 65px;
+
+    background: #fff;
+
+    border-top: 1px solid #e5e7eb;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    z-index: 9999;
+  }
+
+  .mobile-nav a {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+
+    color: #9ca3af;
+
+    font-size: 11px;
+
+    text-decoration: none;
+  }
+
+  .mobile-nav a i {
+    font-size: 18px;
+  }
+
+  .mobile-nav a.active {
+    color: #f97316;
+  }
+}
+
+/* ====================
+   DASHBOARD KANDIDAT
+==================== */
+
+@media (max-width: 768px) {
+  .dashboard-mobile-candidate {
+    display: grid !important;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 8px;
+
+    overflow: visible;
+  }
+
+  .dashboard-mobile-candidate .candidate-card {
+    padding: 10px 8px;
+    border-radius: 14px;
+  }
+
+  .dashboard-mobile-candidate .candidate-card img {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+  }
+
+  .dashboard-mobile-candidate .candidate-card h3 {
+    font-size: 10px;
+    line-height: 1.2;
+
+    margin-top: 6px;
+    margin-bottom: 4px;
+  }
+
+  .dashboard-mobile-candidate .candidate-class {
+    font-size: 7px;
+
+    padding: 2px 5px;
+
+    margin-top: 2px;
+    margin-bottom: 3px;
+  }
+
+  .dashboard-mobile-candidate .candidate-percent {
+    font-size: 8px;
+
+    margin: 0 0 6px;
+  }
+
+  .dashboard-mobile-candidate .candidate-card a {
+    font-size: 9px;
+
+    padding: 6px;
+
+    border-radius: 8px;
+  }
+}
+
+/* ====================================
+   SMALL PHONE
+==================================== */
+
+@media screen and (max-width: 480px) {
+  .content {
+    padding: 12px;
+    padding-bottom: 85px;
+  }
+
+  .hero {
+    padding: 18px 16px;
+  }
+
+  .hero h2 {
+    font-size: 22px;
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+
+  .section-title h2 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,169 @@
+/* ===================================
+   CALON MOBILE
+=================================== */
+
+@media (max-width: 768px) {
+  .candidate-section {
+    padding: 0;
+  }
+
+  /* Header */
+
+  .section-header {
+    margin-bottom: 20px;
+  }
+
+  .section-header h2 {
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+
+  .section-header p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  /* Card */
+
+  .candidate-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .candidate-card {
+    position: relative;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+
+    padding: 18px;
+
+    border-radius: 18px;
+  }
+
+  /* Nomor */
+
+  .candidate-number {
+    width: 38px;
+    height: 38px;
+
+    font-size: 14px;
+
+    top: 12px;
+    left: 12px;
+
+    border-radius: 10px;
+  }
+
+  /* Foto */
+
+  .candidate-image {
+    width: 80px !important;
+    height: 100px !important;
+
+    object-fit: contain;
+    padding-top: 10px;
+  }
+
+  /* Content */
+
+  .candidate-content {
+    flex: 1;
+
+    padding: 22px 0 0 0;
+  }
+
+  .candidate-content h3 {
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .candidate-class {
+    display: inline-block;
+
+    background: #fff7ed;
+    color: #f97316;
+
+    padding: 4px 10px;
+
+    border-radius: 999px;
+
+    font-size: 11px;
+
+    margin-bottom: 12px;
+  }
+
+  .candidate-info {
+    margin-bottom: 10px;
+  }
+
+  .candidate-info h4 {
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+
+  .candidate-info p {
+    font-size: 11px;
+    line-height: 1.5;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+  }
+
+  /* Next Step */
+
+  .next-step {
+    margin-top: 20px;
+
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+
+    padding: 16px;
+
+    border-radius: 18px;
+  }
+
+  .next-content h3 {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .next-content p {
+    display: none;
+  }
+
+  .next-btn {
+    width: 100%;
+    margin-top: 12px;
+
+    justify-content: center;
+  }
+}
+
+/* HP KECIL */
+
+@media (max-width: 480px) {
+  .candidate-card {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .candidate-image {
+    width: 90px !important;
+    height: 130px !important;
+  }
+
+  .candidate-content h3 {
+    font-size: 16px;
+  }
+
+  .candidate-info p {
+    font-size: 11px;
+  }
+}

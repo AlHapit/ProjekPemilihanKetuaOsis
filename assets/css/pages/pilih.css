@@ -1,0 +1,352 @@
+.candidate-section {
+  padding: 30px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.section-header p {
+  color: #6b7280;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.warning-box {
+  background: #fff7ed;
+  border-left: 5px solid var(--primary);
+  color: var(--primary-dark);
+  padding: 18px 24px;
+  border-radius: 16px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.voting-closed {
+  background: #fef2f2;
+  border-left-color: #ef4444;
+  color: #b91c1c;
+}
+
+/* ===========================
+   GRID KANDIDAT
+=========================== */
+
+.candidate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 25px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.candidate-card {
+  position: relative;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+
+  border: 2px solid #e5e7eb;
+
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.candidate-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.candidate-card input[type="radio"] {
+  display: none;
+}
+
+/* ===========================
+   SAAT DIPILIH
+=========================== */
+
+.candidate-card:has(input:checked) {
+  background: #fff7ed;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.15);
+}
+
+.candidate-card:has(input:checked) .candidate-content h3 {
+  color: var(--primary);
+}
+
+.candidate-card:has(input:checked) .candidate-class {
+  color: var(--primary-dark);
+}
+
+/* ===========================
+   NOMOR KANDIDAT
+=========================== */
+
+.candidate-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+
+  width: 46px;
+  height: 46px;
+
+  background: var(--primary);
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  z-index: 2;
+}
+
+/* ===========================
+   ICON CHECK
+=========================== */
+
+.vote-check {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+
+  width: 46px;
+  height: 46px;
+
+  border-radius: 50%;
+
+  background: var(--primary);
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  transform: scale(0.7);
+
+  transition: 0.3s;
+
+  z-index: 2;
+}
+
+.candidate-card:has(input:checked) .vote-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ===========================
+   FOTO
+=========================== */
+
+.candidate-image {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  padding-top: 20px;
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.candidate-content {
+  padding: 25px;
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.candidate-content h3 {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.candidate-class {
+  display: block;
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.candidate-info {
+  margin-bottom: 20px;
+}
+
+.candidate-info:last-child {
+  margin-bottom: 0;
+}
+
+.candidate-info h4 {
+  color: var(--primary);
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.candidate-info p {
+  color: #374151;
+  line-height: 1.7;
+}
+
+/* ===========================
+   BOX KONFIRMASI
+=========================== */
+
+.next-step {
+  margin-top: 40px;
+
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 20px;
+
+  padding: 24px 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.next-step-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.next-step-icon {
+  width: 70px;
+  height: 70px;
+
+  flex-shrink: 0;
+
+  background: #ffedd5;
+  border-radius: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--primary);
+  font-size: 32px;
+}
+
+.next-step h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111827;
+  line-height: 1.4;
+}
+
+.next-step p {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.vote-btn {
+  border: none;
+
+  padding: 16px 30px;
+
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-weight: 600;
+  font-size: 16px;
+
+  transition: all 0.3s ease;
+}
+
+.vote-btn:disabled {
+  background: #9ca3af;
+  color: white;
+  cursor: not-allowed;
+}
+
+.voting-disabled {
+  background: #6b7280 !important;
+  color: white;
+  cursor: not-allowed;
+}
+
+.vote-btn:not(:disabled) {
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+.vote-btn:not(:disabled):hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(249, 115, 22, 0.25);
+}
+
+.vote-btn i {
+  font-size: 15px;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width: 768px) {
+  .candidate-section {
+    padding: 20px;
+  }
+
+  .candidate-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .candidate-content h3 {
+    font-size: 24px;
+  }
+
+  .candidate-image {
+    height: 260px;
+  }
+
+  .next-step {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vote-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ==========================
+   PILIH MOBILE ONLY
+========================== */
+
+@media (max-width: 768px) {
+  .candidate-info {
+    display: none;
+  }
+}

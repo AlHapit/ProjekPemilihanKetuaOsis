@@ -1,0 +1,261 @@
+/* ===================================
+   STATUS MOBILE
+=================================== */
+
+@media (max-width: 768px) {
+  .status-section {
+    padding: 0;
+  }
+
+  /* HEADER */
+
+  .section-header {
+    margin-bottom: 18px;
+  }
+
+  .section-header h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+
+  .section-header p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  /* SUCCESS CARD */
+
+  .success-card {
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    text-align: center;
+
+    gap: 12px;
+
+    border-radius: 20px;
+
+    margin-bottom: 18px;
+  }
+
+  .success-icon {
+    width: 72px;
+    height: 72px;
+
+    min-width: 72px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 8px 20px rgba(34, 197, 94, 0.08);
+  }
+
+  .success-icon i {
+    font-size: 34px;
+  }
+
+  .success-content h3 {
+    font-size: 24px;
+    font-weight: 800;
+
+    margin-bottom: 4px;
+  }
+
+  .success-content h4 {
+    font-size: 17px;
+    line-height: 1.4;
+
+    margin-bottom: 8px;
+  }
+
+  .success-content p {
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    max-width: 280px;
+
+    margin: 0 auto;
+  }
+
+  /* GRID */
+
+  .status-grid {
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+    margin-bottom: 18px;
+  }
+
+  /* CARD */
+
+  .detail-card,
+  .info-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .detail-card h3,
+  .info-card h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  /* DETAIL */
+
+  .detail-item {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .detail-icon {
+    width: 44px;
+    height: 44px;
+
+    border-radius: 12px;
+  }
+
+  .detail-icon i {
+    font-size: 16px;
+  }
+
+  .detail-content span {
+    font-size: 11px;
+  }
+
+  .detail-content strong {
+    font-size: 14px;
+  }
+
+  /* INFO */
+
+  .info-item {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .info-item i {
+    font-size: 18px;
+  }
+
+  .info-item h4 {
+    font-size: 14px;
+  }
+
+  .info-item p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  /* BELUM MEMILIH */
+
+  .pending-card {
+    padding: 28px 18px;
+    border-radius: 20px;
+  }
+
+  .pending-icon {
+    width: 80px;
+    height: 80px;
+
+    margin-bottom: 18px;
+  }
+
+  .pending-icon i {
+    font-size: 36px;
+  }
+
+  .pending-card h3 {
+    font-size: 20px;
+  }
+
+  .pending-card p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .vote-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* BOTTOM CARD */
+
+  .bottom-card {
+    padding: 18px;
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+
+    align-items: stretch;
+  }
+
+  .bottom-text h4 {
+    font-size: 16px;
+  }
+
+  .bottom-text p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .dashboard-btn {
+    width: 100%;
+
+    text-align: center;
+
+    padding: 14px;
+
+    border-radius: 14px;
+  }
+}
+
+/* HP KECIL */
+
+@media (max-width: 480px) {
+  .success-card {
+    padding: 16px;
+  }
+
+  .success-icon {
+    width: 64px;
+    height: 64px;
+
+    min-width: 64px;
+  }
+
+  .success-icon i {
+    font-size: 28px;
+  }
+
+  .success-content h3 {
+    font-size: 20px;
+  }
+
+  .success-content h4 {
+    font-size: 15px;
+  }
+
+  .detail-content strong {
+    font-size: 13px;
+  }
+
+  .info-item p {
+    font-size: 11px;
+  }
+}

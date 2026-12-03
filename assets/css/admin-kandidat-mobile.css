@@ -1,0 +1,215 @@
+/* ===================================
+   KANDIDAT MOBILE
+=================================== */
+
+@media (max-width: 768px) {
+  .content {
+    padding-bottom: 90px;
+  }
+
+  /* ===================
+     HEADER
+  =================== */
+
+  .page-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .page-header h2 {
+    font-size: 22px;
+  }
+
+  .page-header p {
+    font-size: 13px;
+  }
+
+  .btn-add {
+    justify-content: center;
+    width: 100%;
+    padding: 14px;
+  }
+
+  /* ===================
+     STATISTIK
+  =================== */
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+
+    margin-bottom: 20px;
+  }
+
+  .stat-card {
+    padding: 16px;
+
+    flex-direction: column;
+    text-align: center;
+
+    gap: 10px;
+  }
+
+  .stat-card i {
+    width: 46px;
+    height: 46px;
+
+    font-size: 18px;
+  }
+
+  .stat-card h3 {
+    font-size: 12px;
+  }
+
+  .stat-card span {
+    font-size: 22px;
+  }
+
+  /* ===================
+     TABLE HIDE
+  =================== */
+
+  .table-card {
+    display: none;
+  }
+
+  /* ===================
+     PREVIEW
+  =================== */
+
+  .preview-section {
+    margin-top: 0;
+  }
+
+  .preview-section h3 {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+
+  .candidate-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  /* ===================
+     CARD
+  =================== */
+
+  .candidate-card {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .candidate-number {
+    width: 30px;
+    height: 30px;
+
+    top: 10px;
+    left: 10px;
+
+    font-size: 14px;
+
+    border-radius: 8px;
+  }
+
+  .candidate-image {
+    width: 120px;
+    height: 150px;
+
+    margin: 0 auto 12px;
+
+    float: none;
+
+    display: block;
+
+    object-fit: cover;
+  }
+
+  .candidate-content {
+    padding: 0;
+  }
+
+  .candidate-content h3 {
+    text-align: center;
+    font-size: 18px;
+  }
+
+  .candidate-class {
+    display: block;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .candidate-info {
+    display: block;
+  }
+
+  .candidate-info h4 {
+    font-size: 13px;
+  }
+
+  .candidate-info p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  /* ===================
+     BUTTONS
+  =================== */
+
+  .card-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .detail-btn,
+  .edit-btn,
+  .delete-btn {
+    flex: 1;
+
+    min-width: 70px;
+
+    padding: 8px;
+
+    font-size: 12px;
+  }
+}
+
+/* ===================================
+   SMALL PHONE
+=================================== */
+
+@media (max-width: 480px) {
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .candidate-card {
+    padding: 12px;
+  }
+
+  .candidate-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .candidate-content h3 {
+    font-size: 14px;
+  }
+
+  .detail-btn,
+  .edit-btn,
+  .delete-btn {
+    font-size: 11px;
+    padding: 7px;
+  }
+}

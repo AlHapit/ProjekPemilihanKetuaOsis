@@ -1,0 +1,147 @@
+@media (max-width: 768px) {
+  /* ======================
+     HEADER
+  ====================== */
+
+  .page-header {
+    gap: 12px;
+  }
+
+  .page-header h2 {
+    font-size: 24px;
+  }
+
+  .page-header p {
+    font-size: 13px;
+  }
+
+  .btn-add {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* ======================
+     STATS
+  ====================== */
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .stat-card i {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+
+  .stat-card h3 {
+    font-size: 11px;
+  }
+
+  .stat-card span {
+    font-size: 22px;
+  }
+
+  /* ======================
+     SEARCH
+  ====================== */
+
+  .table-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-form {
+    min-width: 100%;
+  }
+
+  /* ======================
+     TABLE OFF
+  ====================== */
+
+  .table-wrapper {
+    display: none;
+  }
+
+  /* ======================
+     MOBILE VOTERS
+  ====================== */
+
+  .mobile-voters {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .voter-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+
+    padding: 14px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+  }
+
+  .voter-info {
+    flex: 1;
+  }
+
+  .voter-info h4 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    color: #111827;
+  }
+
+  .nis,
+  .kelas {
+    display: block;
+    color: #6b7280;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .voter-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  .voter-badges .badge {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+
+  .mobile-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .mobile-actions .btn-edit,
+  .mobile-actions .btn-delete {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* ======================
+   DESKTOP
+====================== */
+
+@media (min-width: 769px) {
+  .mobile-voters {
+    display: none;
+  }
+}

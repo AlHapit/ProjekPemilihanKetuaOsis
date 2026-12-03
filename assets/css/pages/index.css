@@ -1,0 +1,312 @@
+.content {
+  flex: 1;
+  padding: 24px;
+}
+
+/* ======================
+   DASHBOARD GRID
+====================== */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  box-shadow: var(--shadow);
+
+  transition: var(--transition);
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card i {
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--primary);
+  color: white;
+
+  border-radius: 16px;
+
+  font-size: 22px;
+}
+
+.stat-card h3 {
+  font-size: 15px;
+  color: var(--gray-500);
+  margin-bottom: 6px;
+}
+
+.stat-card span {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+/* ======================
+   PROGRESS
+====================== */
+
+.dashboard-row {
+  margin-bottom: 24px;
+}
+
+.progress-card,
+.summary-card,
+.ranking-card,
+.quick-actions {
+  background: white;
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.progress-card h2,
+.summary-card h2,
+.ranking-card h2,
+.quick-actions h2 {
+  margin-bottom: 20px;
+}
+
+.chart-container {
+  position: relative;
+
+  width: 240px;
+  height: 240px;
+
+  margin: 0 auto 20px;
+}
+
+.chart-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.chart-center {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  font-size: 36px;
+  font-weight: 700;
+
+  color: var(--primary);
+}
+
+.progress-card {
+  text-align: center;
+}
+
+.progress-card h2 {
+  text-align: left;
+}
+
+.progress-card p {
+  color: var(--gray-500);
+}
+
+.progress-card p {
+  color: var(--gray-500);
+}
+
+.vote-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 80px;
+
+  margin: 25px 0;
+}
+
+.vote-item {
+  text-align: center;
+}
+
+.vote-item h3 {
+  font-size: 32px;
+  color: var(--primary);
+
+  margin-bottom: 6px;
+}
+
+.vote-item span {
+  color: var(--gray-500);
+  font-weight: 600;
+}
+
+.vote-item:first-child {
+  padding-right: 80px;
+  border-right: 1px solid var(--gray-200);
+}
+
+/* ======================
+   TOTAL SUARA
+====================== */
+
+.summary-card {
+  text-align: center;
+}
+
+.summary-card span {
+  display: block;
+
+  font-size: 54px;
+  font-weight: 700;
+
+  color: var(--primary);
+
+  margin: 16px 0;
+}
+
+.summary-card p {
+  color: var(--gray-500);
+}
+
+/* ======================
+   BOTTOM GRID
+====================== */
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+
+  margin-bottom: 24px;
+}
+
+/* ======================
+   RANKING
+====================== */
+
+.ranking-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.ranking-item:last-child {
+  border-bottom: none;
+}
+
+.ranking-item strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.ranking-item p {
+  color: var(--gray-500);
+}
+
+.ranking-item span {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* ======================
+   QUICK ACTION
+====================== */
+
+.quick-actions {
+  height: fit-content;
+}
+
+.quick-actions a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 16px;
+
+  border-radius: 12px;
+
+  background: #f8fafc;
+
+  color: var(--dark);
+
+  margin-bottom: 12px;
+
+  transition: var(--transition);
+}
+
+.quick-actions a:last-child {
+  margin-bottom: 0;
+}
+
+.quick-actions a:hover {
+  background: #fff7ed;
+  color: var(--primary);
+
+  transform: translateX(5px);
+}
+
+.quick-actions i {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 12px;
+
+  background: var(--primary);
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+}
+
+.quick-actions span {
+  font-weight: 600;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media (max-width: 1200px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard-row,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    padding: 16px;
+  }
+}
